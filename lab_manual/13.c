@@ -7,7 +7,7 @@ typedef union { unsigned int number; unsigned char bytes[sizeof(unsigned int)]; 
  
 int main(void)
 {
-    unsigned int status = 0;
+    unsigned int status = 8;
     DataView view;
     SwitchState state = ON;
     status |= FLAG_ACTIVE;

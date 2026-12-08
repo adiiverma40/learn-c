@@ -6,7 +6,7 @@ int nextCount(void);
  
 int main(void)
 {
-    int a = 10, b = 20;
+    int a = 30  , b = 25;
     printf("Sum = %d\n", add(a, b));
     changeCopy(a);
     printf("a after function = %d\n", a);

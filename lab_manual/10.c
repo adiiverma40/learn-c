@@ -9,7 +9,7 @@ void swap(int *x, int *y)
  
 int main(void)
 {
-    int values[] = {10, 20, 30, 40};
+        int values[] = {29, 40, 3, 0};
     int *ptr = values;
     int i, a = 5, b = 9;
     for (i = 0; i < 4; i++)

@@ -9,7 +9,7 @@ int main(int argc, char *argv[])
     const char *filename = (argc > 1) ? argv[1] : "notes.txt";
     fp = fopen(filename, "w");
     if (fp == NULL) { perror("fopen"); return 1; }
-    fprintf(fp, "Problem Solving with C\nFile handling practice\n");
+    fprintf(fp, "PHP language is A server language\nUsed to create websites.");
     if (fclose(fp) != 0) { perror("fclose"); return 1; }
  
     fp = fopen(filename, "r");

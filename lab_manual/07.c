@@ -2,7 +2,7 @@
 #define N 5
 int main(void)
 {
-    int a[N] = {5, 1, 4, 2, 8}, i, j, temp, comparisons = 0, swaps = 0;
+    int a[N] = {88,-22,66,4,-4}, i, j, temp, comparisons = 0, swaps = 0;
     for (i = 0; i < N - 1; i++) {
         for (j = 0; j < N - 1 - i; j++) {
             comparisons++;
